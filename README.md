@@ -1,4 +1,5 @@
-## Hi there 👋
+# Hello I am monte👋
+A 17 years old Developer from Poland, currently working for NUVO.
 
 <!--
 **monte337/monte337** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
